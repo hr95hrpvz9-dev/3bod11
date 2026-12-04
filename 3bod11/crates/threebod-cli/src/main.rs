@@ -38,7 +38,6 @@ fn main() {
                 );
             }
         }
-
         Err(error) => {
             eprintln!("Lexer error: {}", error);
             process::exit(1);
