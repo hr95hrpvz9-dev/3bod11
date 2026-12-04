@@ -1,0 +1,15 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/threebod-core",
+    "crates/threebod-cli",
+]
+
+[workspace.package]
+version = "2.2.0"
+edition = "2021"
+license = "MIT"
+authors = ["3bod"]
+
+[workspace.dependencies]
+thiserror = "2"
