@@ -21,12 +21,7 @@ pub struct Token {
 }
 
 impl Token {
-    pub fn new(
-        kind: TokenKind,
-        lexeme: String,
-        start: usize,
-        end: usize,
-    ) -> Self {
+    pub fn new(kind: TokenKind, lexeme: String, start: usize, end: usize) -> Self {
         Self {
             kind,
             lexeme,
