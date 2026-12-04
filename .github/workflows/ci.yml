@@ -2,7 +2,13 @@ name: 3bod1 CI
 
 on:
   push:
-    branches: [main]
+    branches:
+      - main
+
+  pull_request:
+    branches:
+      - main
+
   workflow_dispatch:
 
 permissions:
@@ -10,17 +16,32 @@ permissions:
 
 jobs:
   test:
+    name: Rust Tests and Build
     runs-on: ubuntu-latest
+
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout Repository
+        uses: actions/checkout@v4
 
-      - uses: dtolnay/rust-toolchain@stable
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt
 
-      - name: Check formatting
+      - name: Show Rust Version
+        run: rustc --version && cargo --version
+
+      - name: Check Workspace
+        run: cargo metadata --no-deps --format-version 1
+
+      - name: Check Formatting
         run: cargo fmt --all -- --check
 
-      - name: Run tests
-        run: cargo test --workspace
+      - name: Compile Workspace
+        run: cargo check --workspace --all-targets
 
-      - name: Build
+      - name: Run Unit Tests
+        run: cargo test --workspace --all-targets -- --nocapture
+
+      - name: Release Build
         run: cargo build --workspace --release
