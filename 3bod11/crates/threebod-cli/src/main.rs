@@ -31,10 +31,7 @@ fn main() {
             for token in tokens {
                 println!(
                     "{:?} {:?} {}..{}",
-                    token.kind,
-                    token.lexeme,
-                    token.span.start,
-                    token.span.end
+                    token.kind, token.lexeme, token.span.start, token.span.end
                 );
             }
         }
