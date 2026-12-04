@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>تسجيل الدخول — 3bod Ultimate</title>
+<link rel="stylesheet" href="/assets/style.css" />
+</head>
+<body>
+  <div class="auth-shell">
+    <div class="auth-card">
+      <h2>تسجيل الدخول</h2>
+      <div class="sub">ادخل بياناتك للوصول إلى لوحة التحكم</div>
+      <div class="form-error" id="form-error"></div>
+      <form id="login-form">
+        <div class="field">
+          <label for="username">اسم المستخدم</label>
+          <input id="username" name="username" required autocomplete="username" />
+        </div>
+        <div class="field">
+          <label for="password">كلمة المرور</label>
+          <input id="password" name="password" type="password" required autocomplete="current-password" />
+        </div>
+        <button class="btn btn-primary" style="width:100%" type="submit">دخول</button>
+      </form>
+      <div class="switch-link">ما عندك حساب؟ <a href="/register.html">أنشئ واحد</a></div>
+    </div>
+  </div>
+  <script src="/assets/app.js"></script>
+</body>
+</html>
