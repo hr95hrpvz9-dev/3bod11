@@ -45,39 +45,20 @@ impl<'a> Lexer<'a> {
 
             if character.is_ascii_digit() {
                 let lexeme = self.read_number()?;
-
-                tokens.push(Token::new(
-                    TokenKind::Number,
-                    lexeme,
-                    start,
-                    self.position,
-                ));
-
+                tokens.push(Token::new(TokenKind::Number, lexeme, start, self.position));
                 continue;
             }
 
             if character == '"' || character == '\'' {
                 let lexeme = self.read_string(character)?;
-
-                tokens.push(Token::new(
-                    TokenKind::String,
-                    lexeme,
-                    start,
-                    self.position,
-                ));
-
+                tokens.push(Token::new(TokenKind::String, lexeme, start, self.position));
                 continue;
             }
 
             let lexeme = character.to_string();
             self.advance();
 
-            tokens.push(Token::new(
-                TokenKind::Symbol,
-                lexeme,
-                start,
-                self.position,
-            ));
+            tokens.push(Token::new(TokenKind::Symbol, lexeme, start, self.position));
         }
 
         tokens.push(Token::new(
