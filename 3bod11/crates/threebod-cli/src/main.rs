@@ -30,16 +30,16 @@ fn main() {
 
             for token in tokens {
                 println!(
-                    "{:<12} {:<20} {}..{}",
+                    "{:?} {:?} {}..{}",
                     token.kind,
-                    format!("{:?}", token.lexeme),
+                    token.lexeme,
                     token.span.start,
                     token.span.end
                 );
             }
         }
         Err(error) => {
-            eprintln!("Lexer error: {}", error);
+            eprintln!("Lexer error: {:?}", error);
             process::exit(1);
         }
     }
