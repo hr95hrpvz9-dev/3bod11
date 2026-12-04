@@ -1,0 +1,13 @@
+[package]
+name = "threebod-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[[bin]]
+name = "3bod1"
+path = "src/main.rs"
+
+[dependencies]
+threebod-core = { path = "../threebod-core" }
