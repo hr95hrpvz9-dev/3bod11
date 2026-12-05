@@ -17,25 +17,6 @@ function hideError(el) {
   el.classList.remove("show");
 }
 
-const registerForm = document.getElementById("register-form");
-if (registerForm) {
-  registerForm.addEventListener("submit", async (e) => {
-    e.preventDefault();
-    const errorBox = document.getElementById("form-error");
-    hideError(errorBox);
-    const username = document.getElementById("username").value.trim();
-    const email = document.getElementById("email").value.trim();
-    const password = document.getElementById("password").value;
-
-    const { ok, body } = await apiPost("/api/auth/register", { username, email, password });
-    if (!ok) {
-      showError(errorBox, body.error || "تعذر إنشاء الحساب");
-      return;
-    }
-    window.location.href = "/dashboard.html";
-  });
-}
-
 const loginForm = document.getElementById("login-form");
 if (loginForm) {
   loginForm.addEventListener("submit", async (e) => {

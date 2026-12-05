@@ -3,14 +3,23 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>تسجيل الدخول — 3bod Ultimate</title>
+<title>تسجيل الدخول — Lunex</title>
 <link rel="stylesheet" href="/assets/style.css" />
 </head>
 <body>
   <div class="auth-shell">
     <div class="auth-card">
-      <h2>تسجيل الدخول</h2>
-      <div class="sub">ادخل بياناتك للوصول إلى لوحة التحكم</div>
+      <div class="brand">
+        <span class="logo-badge">
+          <svg viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="20" cy="20" r="14" fill="#ffffff"/>
+            <circle cx="27" cy="15" r="13" fill="#000000"/>
+          </svg>
+        </span>
+        <span class="brand-name">Lunex</span>
+      </div>
+      <h2>دخول لوحة التحكم</h2>
+      <div class="sub">دخول إداري خاص — لا يوجد تسجيل حسابات عامة</div>
       <div class="form-error" id="form-error"></div>
       <form id="login-form">
         <div class="field">
@@ -23,7 +32,6 @@
         </div>
         <button class="btn btn-primary" style="width:100%" type="submit">دخول</button>
       </form>
-      <div class="switch-link">ما عندك حساب؟ <a href="/register.html">أنشئ واحد</a></div>
     </div>
   </div>
   <script src="/assets/app.js"></script>
