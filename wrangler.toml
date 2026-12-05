@@ -1,4 +1,4 @@
-name = "3bod-ultimate"
+name = "3bod11"
 main = "src/index.js"
 compatibility_date = "2024-09-23"
 
@@ -8,5 +8,5 @@ binding = "ASSETS"
 
 [[d1_databases]]
 binding = "DB"
-database_name = "bod_ultimate_db"
-database_id = "REPLACE_WITH_REAL_D1_DATABASE_ID"
+database_name = "db"
+database_id = "dbe33465-58ae-4a99-a5f8-cd511c982a66"
